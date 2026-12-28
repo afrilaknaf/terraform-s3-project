@@ -24,8 +24,8 @@ jobs:
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::308224965358:role/GitHubActionsRole
-          aws-region: ap-south-1
+          role-to-assume: arn:aws:iam::661660718310:role/Afril-s3-demo
+          aws-region: us-east-1
 
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
